@@ -85,11 +85,7 @@ Exploring and developing web-based solutions using modern development practices,
 - Laravel
 - CodeIgniter
 - MySQL / PostgreSQL
-
-> Replace the project descriptions and repository links with the actual public repositories once they are available.
-
 ---
-
 ## 📫 Connect With Me
 
 <div align="center">
