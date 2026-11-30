@@ -4,7 +4,7 @@
 
 # Hi, I'm Davin Amanta 👋
 
-### Web Developer | Informatics & Computer Engineering Education Student
+**Web Developer | Informatics & Computer Engineering Education Student**
 
 I enjoy building web applications, developing backend systems, and exploring new technologies.
 
@@ -30,62 +30,60 @@ Currently learning, building, and improving my skills in software development.
 
 ## 🛠️ Tech Stack
 
-### Programming Languages
+**Programming Languages**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,php,python" />
+  <img src="https://skillicons.dev/icons?i=html,css,php,python" alt="Programming Languages" />
 </p>
 
-### Frameworks & Libraries
+**Frameworks & Libraries**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,bootstrap,codeigniter" />
+  <img src="https://skillicons.dev/icons?i=laravel,bootstrap,codeigniter" alt="Frameworks and Libraries" />
 </p>
 
-### Database
+**Database**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgresql" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgresql" alt="Databases" />
 </p>
 
-### Tools & Technologies
+**Tools & Technologies**
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" alt="Development Tools" />
 </p>
 
 ---
 
 ## 🚀 Featured Projects
 
-Here are some projects and development areas I have worked on.
-
 ### 01. Flip Flop POS
+
 **Point of Sale & Inventory Management System**
 
 A web-based cashier application designed to manage sales transactions, product inventory, and stock management for an electronics store.
 
-- Laravel
-- PHP
-- MySQL
-- Bootstrap / Mazer
+**Technologies:** Laravel · PHP · MySQL · Bootstrap / Mazer
 
 ### 02. BAZNAS API
+
 **Employee Management REST API**
 
 A backend application focused on employee data management, role-based access, and server-side data processing.
 
-- Laravel 12
-- REST API
-- MySQL
-- Yajra DataTables
+**Technologies:** Laravel 12 · REST API · MySQL · Yajra DataTables
 
 ### 03. Web Development Projects
+
 **Web Applications & Digital Solutions**
 
 Exploring and developing web-based solutions using modern development practices, database management, and API integration.
 
-- PHP
-- Laravel
-- CodeIgniter
-- MySQL / PostgreSQL
+**Technologies:** PHP · Laravel · CodeIgniter · MySQL · PostgreSQL
+
 ---
+
 ## 📫 Connect With Me
 
 <div align="center">
